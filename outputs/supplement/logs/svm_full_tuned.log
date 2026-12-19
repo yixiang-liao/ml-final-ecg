@@ -1,0 +1,6 @@
+fitting SVC on (87554, 187) {'C': 10.0, 'gamma': 0.004218664485961199, 'class_weight': None}
+fit 390s, nSV=8562
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+SVM-RBF (Full) tuned: macro-F1=0.8650 (notebook 0.7206) acc=0.9769
+written: D:\115-1_ML_Final\ECG-ML\outputs\supplement\svm_full_tuned.json

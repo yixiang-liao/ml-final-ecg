@@ -1,0 +1,755 @@
+{
+ "env": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_threads": 32,
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 5060"
+ },
+ "seed": 42,
+ "timing_idle": true,
+ "models": {
+  "Nearest Centroid": {
+   "accuracy": 0.5387812899689384,
+   "macro_f1": 0.340063404470596,
+   "weighted_f1": 0.6220693110045615,
+   "per_class": {
+    "N": {
+     "precision": 0.9000720850603713,
+     "recall": 0.5513301688928137,
+     "f1": 0.683803395399781,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.255663430420712,
+     "recall": 0.2841726618705036,
+     "f1": 0.26916524701873934,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.1496937212863706,
+     "recall": 0.27002762430939226,
+     "f1": 0.19261083743842364,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.032692307692307694,
+     "recall": 0.9444444444444444,
+     "f1": 0.06319702602230483,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.3828016643550624,
+     "recall": 0.6865671641791045,
+     "f1": 0.4915405164737311,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     9989,
+     351,
+     2117,
+     4213,
+     1448
+    ],
+    [
+     202,
+     158,
+     82,
+     81,
+     33
+    ],
+    [
+     445,
+     109,
+     391,
+     205,
+     298
+    ],
+    [
+     5,
+     0,
+     3,
+     153,
+     1
+    ],
+    [
+     457,
+     0,
+     19,
+     28,
+     1104
+    ]
+   ],
+   "train_time_s": 0.22707600001012906,
+   "predict_time_s": 0.023887100047431886,
+   "device": "CPU",
+   "n_train": 87554,
+   "params": "default, standardized",
+   "config_changed": false,
+   "change_reason": "",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.5387812899689384,
+    "macro_f1": 0.340063404470596,
+    "weighted_f1": 0.6220693110045615,
+    "params": "default, standardized",
+    "train_time_s": 0.1376652000035392,
+    "predict_time_s": 0.01532539999607252
+   }
+  },
+  "KNN (k=3)": {
+   "accuracy": 0.9755161702905171,
+   "macro_f1": 0.8768486101030755,
+   "weighted_f1": 0.974615895901133,
+   "per_class": {
+    "N": {
+     "precision": 0.9800903008214111,
+     "recall": 0.9944254332707805,
+     "f1": 0.9872058299772609,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.88,
+     "recall": 0.6726618705035972,
+     "f1": 0.762487257900102,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.9402017291066282,
+     "recall": 0.9012430939226519,
+     "f1": 0.9203102961918195,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.7928571428571428,
+     "recall": 0.6851851851851852,
+     "f1": 0.7350993377483444,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9955012853470437,
+     "recall": 0.9633084577114428,
+     "f1": 0.9791403286978508,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     18017,
+     47,
+     44,
+     6,
+     4
+    ],
+    [
+     165,
+     374,
+     16,
+     1,
+     0
+    ],
+    [
+     115,
+     3,
+     1305,
+     22,
+     3
+    ],
+    [
+     35,
+     0,
+     16,
+     111,
+     0
+    ],
+    [
+     51,
+     1,
+     7,
+     0,
+     1549
+    ]
+   ],
+   "train_time_s": 0.012449699977878481,
+   "predict_time_s": 12.934518299996853,
+   "device": "GPU (NVIDIA GeForce RTX 5060)",
+   "n_train": 87554,
+   "params": "k=3, standardized",
+   "config_changed": false,
+   "change_reason": "",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.9755161702905171,
+    "macro_f1": 0.8768486101030755,
+    "weighted_f1": 0.974615895901133,
+    "params": "k=3, standardized",
+    "train_time_s": 0.04373409999971045,
+    "predict_time_s": 12.926985999998578
+   }
+  },
+  "Random Forest": {
+   "accuracy": 0.9771149278275169,
+   "macro_f1": 0.8893335185314608,
+   "weighted_f1": 0.976569669710324,
+   "per_class": {
+    "N": {
+     "precision": 0.9829924532429181,
+     "recall": 0.992107296611105,
+     "f1": 0.9875288429842874,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.8592750533049041,
+     "recall": 0.7248201438848921,
+     "f1": 0.7863414634146342,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.9474053295932678,
+     "recall": 0.9330110497237569,
+     "f1": 0.9401530967292971,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.8156028368794326,
+     "recall": 0.7098765432098766,
+     "f1": 0.759075907590759,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9853503184713376,
+     "recall": 0.9620646766169154,
+     "f1": 0.973568281938326,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     17975,
+     65,
+     51,
+     11,
+     16
+    ],
+    [
+     150,
+     403,
+     2,
+     0,
+     1
+    ],
+    [
+     75,
+     1,
+     1351,
+     15,
+     6
+    ],
+    [
+     31,
+     0,
+     16,
+     115,
+     0
+    ],
+    [
+     55,
+     0,
+     6,
+     0,
+     1547
+    ]
+   ],
+   "train_time_s": 4.823191799980123,
+   "predict_time_s": 0.11825490003684536,
+   "device": "CPU (32 threads)",
+   "n_train": 87554,
+   "params": "n_estimators=200, max_depth=None, class_weight=balanced",
+   "config_changed": false,
+   "change_reason": "",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.9771149278275169,
+    "macro_f1": 0.8893335185314608,
+    "weighted_f1": 0.976569669710324,
+    "params": "n_estimators=200, max_depth=None, class_weight=balanced",
+    "train_time_s": 2.5724807000005967,
+    "predict_time_s": 0.0937428999968688
+   }
+  },
+  "1D-CNN (GAP, spec)": {
+   "accuracy": 0.8563858943906449,
+   "macro_f1": 0.6518153527178612,
+   "weighted_f1": 0.8869430050729313,
+   "per_class": {
+    "N": {
+     "precision": 0.9822575516693164,
+     "recall": 0.8525223534606469,
+     "f1": 0.912803238483586,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.1786046511627907,
+     "recall": 0.6906474820143885,
+     "f1": 0.2838137472283814,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.7560240963855421,
+     "recall": 0.8667127071823204,
+     "f1": 0.8075933075933076,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.1988472622478386,
+     "recall": 0.8518518518518519,
+     "f1": 0.32242990654205606,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9170174383644016,
+     "recall": 0.9483830845771144,
+     "f1": 0.9324365637419749,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     15446,
+     1726,
+     356,
+     473,
+     117
+    ],
+    [
+     154,
+     384,
+     9,
+     8,
+     1
+    ],
+    [
+     71,
+     32,
+     1255,
+     70,
+     20
+    ],
+    [
+     12,
+     3,
+     9,
+     138,
+     0
+    ],
+    [
+     42,
+     5,
+     31,
+     5,
+     1525
+    ]
+   ],
+   "train_time_s": 3.6737533999839798,
+   "predict_time_s": 0.04936300002736971,
+   "device": "GPU (NVIDIA GeForce RTX 5060)",
+   "n_train": 87554,
+   "params": "gap, class weight=balanced, 2 epochs, batch 256, Adam 1e-3",
+   "config_changed": false,
+   "change_reason": "",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.8563858943906449,
+    "macro_f1": 0.6518153527178612,
+    "weighted_f1": 0.8869430050729313,
+    "params": "gap, class weight=balanced, 2 epochs, batch 256, Adam 1e-3",
+    "train_time_s": 1.8436222999953316,
+    "predict_time_s": 0.05073749999428401
+   }
+  },
+  "1D-CNN (Flatten, unweighted)": {
+   "accuracy": 0.9793075095925452,
+   "macro_f1": 0.878658500211495,
+   "weighted_f1": 0.9780052796627782,
+   "per_class": {
+    "N": {
+     "precision": 0.9796305325315564,
+     "recall": 0.9980682194502705,
+     "f1": 0.9887634305711239,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.9430051813471503,
+     "recall": 0.6546762589928058,
+     "f1": 0.772823779193206,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.9763837638376384,
+     "recall": 0.9136740331491713,
+     "f1": 0.9439885836603639,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.8867924528301887,
+     "recall": 0.5802469135802469,
+     "f1": 0.7014925373134329,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9930643127364439,
+     "recall": 0.9794776119402985,
+     "f1": 0.9862241703193487,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     18083,
+     17,
+     15,
+     0,
+     3
+    ],
+    [
+     188,
+     364,
+     4,
+     0,
+     0
+    ],
+    [
+     100,
+     5,
+     1323,
+     12,
+     8
+    ],
+    [
+     57,
+     0,
+     11,
+     94,
+     0
+    ],
+    [
+     31,
+     0,
+     2,
+     0,
+     1575
+    ]
+   ],
+   "train_time_s": 5.760139300022274,
+   "predict_time_s": 0.04891089996090159,
+   "device": "GPU (NVIDIA GeForce RTX 5060)",
+   "n_train": 87554,
+   "params": "flatten, class weight=none, 6 epochs, batch 256, Adam 1e-3",
+   "config_changed": false,
+   "change_reason": "",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.9793075095925452,
+    "macro_f1": 0.878658500211495,
+    "weighted_f1": 0.9780052796627782,
+    "params": "flatten, class weight=none, 6 epochs, batch 256, Adam 1e-3",
+    "train_time_s": 5.32621300000028,
+    "predict_time_s": 0.05039560000295751
+   }
+  },
+  "Logistic Regression": {
+   "accuracy": 0.9149004202448383,
+   "macro_f1": 0.6639362463742969,
+   "weighted_f1": 0.9031587614288402,
+   "per_class": {
+    "N": {
+     "precision": 0.9244080617584581,
+     "recall": 0.9847665305221327,
+     "f1": 0.9536331810043026,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.8162544169611308,
+     "recall": 0.4154676258992806,
+     "f1": 0.5506555423122765,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.6616022099447514,
+     "recall": 0.3308011049723757,
+     "f1": 0.44106813996316757,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.580952380952381,
+     "recall": 0.3765432098765432,
+     "f1": 0.45692883895131087,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9574036511156186,
+     "recall": 0.8805970149253731,
+     "f1": 0.9173955296404276,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     17842,
+     37,
+     193,
+     11,
+     35
+    ],
+    [
+     299,
+     231,
+     26,
+     0,
+     0
+    ],
+    [
+     894,
+     14,
+     479,
+     33,
+     28
+    ],
+    [
+     93,
+     0,
+     8,
+     61,
+     0
+    ],
+    [
+     173,
+     1,
+     18,
+     0,
+     1416
+    ]
+   ],
+   "train_time_s": 13.454052399960347,
+   "predict_time_s": 0.005140800029039383,
+   "device": "CPU",
+   "n_train": 87554,
+   "params": "multinomial, C=100, class_weight=none",
+   "config_changed": true,
+   "change_reason": "validation prefers this C / class_weight over the notebook's C=1, balanced",
+   "reproduces_notebook_confusion_matrix": false,
+   "notebook": {
+    "accuracy": 0.6740818563858944,
+    "macro_f1": 0.4789141964829353,
+    "weighted_f1": 0.7373178588992118,
+    "params": "multinomial, class_weight=balanced",
+    "train_time_s": 8.228827200000524,
+    "predict_time_s": 0.002937600002042018
+   }
+  },
+  "Decision Tree": {
+   "accuracy": 0.9545496071624338,
+   "macro_f1": 0.8056040432243691,
+   "weighted_f1": 0.9543904512035021,
+   "per_class": {
+    "N": {
+     "precision": 0.974866339635121,
+     "recall": 0.9762115023733304,
+     "f1": 0.9755384572957172,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.6912878787878788,
+     "recall": 0.6564748201438849,
+     "f1": 0.6734317343173432,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.86001386001386,
+     "recall": 0.8570441988950276,
+     "f1": 0.8585264614320305,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.5748502994011976,
+     "recall": 0.5925925925925926,
+     "f1": 0.5835866261398176,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.936064556176288,
+     "recall": 0.9378109452736318,
+     "f1": 0.9369369369369369,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     17687,
+     150,
+     158,
+     38,
+     85
+    ],
+    [
+     173,
+     365,
+     11,
+     4,
+     3
+    ],
+    [
+     158,
+     7,
+     1241,
+     27,
+     15
+    ],
+    [
+     40,
+     1,
+     25,
+     96,
+     0
+    ],
+    [
+     85,
+     5,
+     8,
+     2,
+     1508
+    ]
+   ],
+   "train_time_s": 15.574998499942012,
+   "predict_time_s": 0.010713100025895983,
+   "device": "CPU",
+   "n_train": 87554,
+   "params": "max_depth=None, class_weight=balanced",
+   "config_changed": false,
+   "change_reason": "class_weight now compared on validation",
+   "reproduces_notebook_confusion_matrix": true,
+   "notebook": {
+    "accuracy": 0.9545496071624338,
+    "macro_f1": 0.8056040432243691,
+    "weighted_f1": 0.9543904512035021,
+    "params": "max_depth=None, class_weight=balanced",
+    "train_time_s": 9.936571400001412,
+    "predict_time_s": 0.008581499998399522
+   }
+  },
+  "SVM-RBF (Subset)": {
+   "accuracy": 0.9261830805773799,
+   "macro_f1": 0.770151915339038,
+   "weighted_f1": 0.9359182931995416,
+   "per_class": {
+    "N": {
+     "precision": 0.9904829461488444,
+     "recall": 0.9248261397505243,
+     "f1": 0.9565291851006137,
+     "support": 18118
+    },
+    "S": {
+     "precision": 0.3425499231950845,
+     "recall": 0.802158273381295,
+     "f1": 0.48008611410118407,
+     "support": 556
+    },
+    "V": {
+     "precision": 0.7943056362579896,
+     "recall": 0.944060773480663,
+     "f1": 0.8627327232565478,
+     "support": 1448
+    },
+    "F": {
+     "precision": 0.46153846153846156,
+     "recall": 0.8148148148148148,
+     "f1": 0.5892857142857143,
+     "support": 162
+    },
+    "Q": {
+     "precision": 0.9453781512605042,
+     "recall": 0.9794776119402985,
+     "f1": 0.9621258399511301,
+     "support": 1608
+    }
+   },
+   "confusion_matrix": [
+    [
+     16756,
+     836,
+     323,
+     121,
+     82
+    ],
+    [
+     93,
+     446,
+     12,
+     0,
+     5
+    ],
+    [
+     34,
+     10,
+     1367,
+     33,
+     4
+    ],
+    [
+     16,
+     3,
+     11,
+     132,
+     0
+    ],
+    [
+     18,
+     7,
+     8,
+     0,
+     1575
+    ]
+   ],
+   "train_time_s": 11.973194599966519,
+   "predict_time_s": 10.738244300009683,
+   "device": "CPU",
+   "n_train": 11864,
+   "params": "C=10, gamma=0.00422 (1x scale), class_weight=none, cap 3000/class",
+   "config_changed": true,
+   "change_reason": "C, gamma and class_weight tuned on validation (notebook used defaults)",
+   "reproduces_notebook_confusion_matrix": false,
+   "notebook": {
+    "accuracy": 0.8573451489128449,
+    "macro_f1": 0.6474581249458391,
+    "weighted_f1": 0.8850426668088842,
+    "params": "C=1, gamma=scale, cap 3000/class",
+    "train_time_s": 3.726010899998073,
+    "predict_time_s": 6.852123499993468
+   },
+   "n_support_vectors": 3915,
+   "train_counts": {
+    "N": 3000,
+    "S": 2223,
+    "V": 3000,
+    "F": 641,
+    "Q": 3000
+   }
+  }
+ },
+ "prediction_keys": {
+  "Nearest Centroid": "Nearest_Centroid",
+  "KNN (k=3)": "KNN_(k=3)",
+  "Random Forest": "Random_Forest",
+  "1D-CNN (GAP, spec)": "1D-CNN_(GAP,_spec)",
+  "1D-CNN (Flatten, unweighted)": "1D-CNN_(Flatten,_unweighted)",
+  "Logistic Regression": "Logistic_Regression",
+  "Decision Tree": "Decision_Tree",
+  "SVM-RBF (Subset)": "SVM-RBF_(Subset)"
+ }
+}

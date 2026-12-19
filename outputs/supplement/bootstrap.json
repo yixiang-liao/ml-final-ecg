@@ -1,0 +1,1602 @@
+{
+ "method": {
+  "B": 2000,
+  "seed": 42,
+  "unit": "beat",
+  "interval": "percentile 95%",
+  "n_test": 21892,
+  "caveat": "beat-level resampling ignores within-patient correlation; real intervals are wider"
+ },
+ "stat_names": [
+  "macro_f1",
+  "macro_f1_4class",
+  "macro_f1_4class_drop_q_beats",
+  "accuracy",
+  "f1_N",
+  "f1_S",
+  "f1_V",
+  "f1_F",
+  "f1_Q"
+ ],
+ "ranking": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)",
+  "KNN (k=3)",
+  "SVM-RBF (Full)",
+  "Decision Tree",
+  "SVM-RBF (Subset)",
+  "Logistic Regression",
+  "1D-CNN (GAP, spec)",
+  "Nearest Centroid"
+ ],
+ "top3": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)",
+  "KNN (k=3)"
+ ],
+ "gap_top1_top3": 0.012484908428385344,
+ "trio": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)",
+  "KNN (k=3)"
+ ],
+ "gap_trio": 0.012484908428385344,
+ "top_group": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)"
+ ],
+ "gap_top_group": 0.010675018319965757,
+ "top_group_rule": "best model plus every model whose paired 95% interval for (best - model) includes zero",
+ "top_group_simultaneous": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)",
+  "KNN (k=3)"
+ ],
+ "top_group_4class": [
+  "Random Forest"
+ ],
+ "top_group_simultaneous_4class": [
+  "Random Forest",
+  "1D-CNN (Flatten, unweighted)",
+  "KNN (k=3)"
+ ],
+ "simultaneous_rule": "as top_group, with Bonferroni-adjusted intervals over the 8 comparisons with the top-ranked model (99.375% per comparison)",
+ "n_comparisons_with_best": 8,
+ "per_model": {
+  "Nearest Centroid": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.340063404470596,
+    "ci95": [
+     0.331293223694397,
+     0.3489119624296587
+    ],
+    "ci_width": 0.017618738735261708,
+    "boot_se": 0.004499993549592589
+   },
+   "macro_f1_4class": {
+    "point": 0.3021941264698122,
+    "ci95": [
+     0.2924646594715838,
+     0.3120139432009096
+    ],
+    "ci_width": 0.019549283729325795,
+    "boot_se": 0.005040902399251192
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.3052289503372089,
+    "ci95": [
+     0.29554399250688174,
+     0.31504078776247463
+    ],
+    "ci_width": 0.01949679525559289,
+    "boot_se": 0.005043866206545036
+   },
+   "accuracy": {
+    "point": 0.5387812899689384,
+    "ci95": [
+     0.532157865887082,
+     0.5452676776904806
+    ],
+    "ci_width": 0.013109811803398541,
+    "boot_se": 0.0034024615394233648
+   },
+   "f1_N": {
+    "point": 0.683803395399781,
+    "ci95": [
+     0.6774716148674547,
+     0.6897974445120614
+    ],
+    "ci_width": 0.012325829644606712,
+    "boot_se": 0.0031612691763607376
+   },
+   "f1_S": {
+    "point": 0.26916524701873934,
+    "ci95": [
+     0.2374070235337154,
+     0.30253804347826085
+    ],
+    "ci_width": 0.06513101994454545,
+    "boot_se": 0.017027090374321804
+   },
+   "f1_V": {
+    "point": 0.19261083743842364,
+    "ci95": [
+     0.17681854303589187,
+     0.2081868847789206
+    ],
+    "ci_width": 0.031368341743028744,
+    "boot_se": 0.008107576852617863
+   },
+   "f1_F": {
+    "point": 0.06319702602230483,
+    "ci95": [
+     0.054020322896007285,
+     0.07243662444362882
+    ],
+    "ci_width": 0.018416301547621534,
+    "boot_se": 0.004831465135666518
+   },
+   "f1_Q": {
+    "point": 0.4915405164737311,
+    "ci95": [
+     0.47308936859105016,
+     0.5092670294136377
+    ],
+    "ci_width": 0.0361776608225875,
+    "boot_se": 0.009231096780768108
+   }
+  },
+  "KNN (k=3)": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.8768486101030755,
+    "ci95": [
+     0.8624323755719177,
+     0.8899530438711059
+    ],
+    "ci_width": 0.0275206682991882,
+    "boot_se": 0.0070016765908491275
+   },
+   "macro_f1_4class": {
+    "point": 0.8512756804543816,
+    "ci95": [
+     0.8332500542256612,
+     0.8677763875234957
+    ],
+    "ci_width": 0.0345263332978345,
+    "boot_se": 0.00870650773455753
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.8523848090598422,
+    "ci95": [
+     0.8342853509045502,
+     0.8688712634691862
+    ],
+    "ci_width": 0.034585912564635946,
+    "boot_se": 0.008714749277362668
+   },
+   "accuracy": {
+    "point": 0.9755161702905171,
+    "ci95": [
+     0.9734149460990316,
+     0.9775260369084597
+    ],
+    "ci_width": 0.004111090809428175,
+    "boot_se": 0.0010452270207510406
+   },
+   "f1_N": {
+    "point": 0.9872058299772609,
+    "ci95": [
+     0.9860239123879224,
+     0.9883508591394965
+    ],
+    "ci_width": 0.002326946751574077,
+    "boot_se": 0.0005944013745855868
+   },
+   "f1_S": {
+    "point": 0.762487257900102,
+    "ci95": [
+     0.7310051178352911,
+     0.7914580371088622
+    ],
+    "ci_width": 0.060452919273571104,
+    "boot_se": 0.015123936310674367
+   },
+   "f1_V": {
+    "point": 0.9203102961918195,
+    "ci95": [
+     0.9091526120937886,
+     0.9301656370283673
+    ],
+    "ci_width": 0.021013024934578683,
+    "boot_se": 0.005263039219729711
+   },
+   "f1_F": {
+    "point": 0.7350993377483444,
+    "ci95": [
+     0.6757633522435421,
+     0.7896481355512954
+    ],
+    "ci_width": 0.11388478330775331,
+    "boot_se": 0.029291643626293995
+   },
+   "f1_Q": {
+    "point": 0.9791403286978508,
+    "ci95": [
+     0.9739298358545221,
+     0.9837278554707776
+    ],
+    "ci_width": 0.009798019616255482,
+    "boot_se": 0.002506660118520132
+   }
+  },
+  "Random Forest": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.8893335185314608,
+    "ci95": [
+     0.8762571900405892,
+     0.9015801570590133
+    ],
+    "ci_width": 0.02532296701842407,
+    "boot_se": 0.00651774667037478
+   },
+   "macro_f1_4class": {
+    "point": 0.8682748276797445,
+    "ci95": [
+     0.8518370637805776,
+     0.8836932489731026
+    ],
+    "ci_width": 0.03185618519252509,
+    "boot_se": 0.00810664070719079
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.8691400992519521,
+    "ci95": [
+     0.8527346141818837,
+     0.8846260525823253
+    ],
+    "ci_width": 0.03189143840044162,
+    "boot_se": 0.008105713837979103
+   },
+   "accuracy": {
+    "point": 0.9771149278275169,
+    "ci95": [
+     0.97528777635666,
+     0.9791247944454595
+    ],
+    "ci_width": 0.0038370180887995486,
+    "boot_se": 0.0010002605246666328
+   },
+   "f1_N": {
+    "point": 0.9875288429842874,
+    "ci95": [
+     0.9864175240692176,
+     0.9887141705401404
+    ],
+    "ci_width": 0.0022966464709228696,
+    "boot_se": 0.0005835826367062006
+   },
+   "f1_S": {
+    "point": 0.7863414634146342,
+    "ci95": [
+     0.7579973684210526,
+     0.8125
+    ],
+    "ci_width": 0.054502631578947414,
+    "boot_se": 0.014128588109674116
+   },
+   "f1_V": {
+    "point": 0.9401530967292971,
+    "ci95": [
+     0.9312813171080888,
+     0.9490588085581837
+    ],
+    "ci_width": 0.017777491450094884,
+    "boot_se": 0.004548370726027106
+   },
+   "f1_F": {
+    "point": 0.759075907590759,
+    "ci95": [
+     0.7026936635632288,
+     0.8095311130587204
+    ],
+    "ci_width": 0.10683744949549157,
+    "boot_se": 0.027795861517811618
+   },
+   "f1_Q": {
+    "point": 0.973568281938326,
+    "ci95": [
+     0.967780670399391,
+     0.9792456091457846
+    ],
+    "ci_width": 0.01146493874639365,
+    "boot_se": 0.002909779776617149
+   }
+  },
+  "1D-CNN (GAP, spec)": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.6518153527178612,
+    "ci95": [
+     0.641851138462575,
+     0.6618336353662234
+    ],
+    "ci_width": 0.019982496903648395,
+    "boot_se": 0.005176072454530884
+   },
+   "macro_f1_4class": {
+    "point": 0.5816600499618327,
+    "ci95": [
+     0.5696195636539252,
+     0.5940283988324895
+    ],
+    "ci_width": 0.024408835178564292,
+    "boot_se": 0.0063074774166464505
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.5845826305525075,
+    "ci95": [
+     0.5726392490705764,
+     0.5971214362436754
+    ],
+    "ci_width": 0.024482187173099024,
+    "boot_se": 0.006333121608569407
+   },
+   "accuracy": {
+    "point": 0.8563858943906449,
+    "ci95": [
+     0.8519093732870455,
+     0.8609537730677873
+    ],
+    "ci_width": 0.009044399780741785,
+    "boot_se": 0.0023425924016246915
+   },
+   "f1_N": {
+    "point": 0.912803238483586,
+    "ci95": [
+     0.9097305716092443,
+     0.9158769569283646
+    ],
+    "ci_width": 0.006146385319120262,
+    "boot_se": 0.0015674432114772484
+   },
+   "f1_S": {
+    "point": 0.2838137472283814,
+    "ci95": [
+     0.2622200137055601,
+     0.3051375677952345
+    ],
+    "ci_width": 0.0429175540896744,
+    "boot_se": 0.011198255421221416
+   },
+   "f1_V": {
+    "point": 0.8075933075933076,
+    "ci95": [
+     0.7919844301102948,
+     0.8225246153339786
+    ],
+    "ci_width": 0.030540185223683736,
+    "boot_se": 0.007722575551017995
+   },
+   "f1_F": {
+    "point": 0.32242990654205606,
+    "ci95": [
+     0.28258221680876977,
+     0.36237336487024935
+    ],
+    "ci_width": 0.07979114806147958,
+    "boot_se": 0.02031908109389932
+   },
+   "f1_Q": {
+    "point": 0.9324365637419749,
+    "ci95": [
+     0.923367100393249,
+     0.9410003564004408
+    ],
+    "ci_width": 0.01763325600719179,
+    "boot_se": 0.004539048082461056
+   }
+  },
+  "1D-CNN (Flatten, unweighted)": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.878658500211495,
+    "ci95": [
+     0.8632729466393073,
+     0.8927728360671808
+    ],
+    "ci_width": 0.029499889427873516,
+    "boot_se": 0.007345611303604974
+   },
+   "macro_f1_4class": {
+    "point": 0.8517670826845316,
+    "ci95": [
+     0.8327701362105652,
+     0.8694413880764396
+    ],
+    "ci_width": 0.03667125186587439,
+    "boot_se": 0.009163389847286239
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.8521452705602334,
+    "ci95": [
+     0.8332124246916955,
+     0.8697483703267263
+    ],
+    "ci_width": 0.03653594563503071,
+    "boot_se": 0.009162598774798952
+   },
+   "accuracy": {
+    "point": 0.9793075095925452,
+    "ci95": [
+     0.9773890005481455,
+     0.981226018636945
+    ],
+    "ci_width": 0.0038370180887995486,
+    "boot_se": 0.0009789339785642947
+   },
+   "f1_N": {
+    "point": 0.9887634305711239,
+    "ci95": [
+     0.9876347067355397,
+     0.9898957022186331
+    ],
+    "ci_width": 0.002260995483093442,
+    "boot_se": 0.0005661185774192704
+   },
+   "f1_S": {
+    "point": 0.772823779193206,
+    "ci95": [
+     0.7422217602217602,
+     0.8032144973335966
+    ],
+    "ci_width": 0.06099273711183639,
+    "boot_se": 0.01536921602645262
+   },
+   "f1_V": {
+    "point": 0.9439885836603639,
+    "ci95": [
+     0.9348456221833127,
+     0.9524808085200711
+    ],
+    "ci_width": 0.017635186336758424,
+    "boot_se": 0.004398817005591039
+   },
+   "f1_F": {
+    "point": 0.7014925373134329,
+    "ci95": [
+     0.6351767585362911,
+     0.760588441682121
+    ],
+    "ci_width": 0.12541168314582996,
+    "boot_se": 0.03164169715713533
+   },
+   "f1_Q": {
+    "point": 0.9862241703193487,
+    "ci95": [
+     0.9819782775000498,
+     0.9900994685632862
+    ],
+    "ci_width": 0.008121191063236388,
+    "boot_se": 0.0020191618269559592
+   }
+  },
+  "Logistic Regression": {
+   "source": "per-beat predictions",
+   "config_changed": true,
+   "macro_f1": {
+    "point": 0.6639362463742969,
+    "ci95": [
+     0.6452572192333657,
+     0.6818245178019718
+    ],
+    "ci_width": 0.03656729856860619,
+    "boot_se": 0.009291342229987612
+   },
+   "macro_f1_4class": {
+    "point": 0.6005714255577643,
+    "ci95": [
+     0.5769006733174858,
+     0.6227797126431845
+    ],
+    "ci_width": 0.0458790393256987,
+    "boot_se": 0.011514497970859789
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.6027645112532101,
+    "ci95": [
+     0.5790618680669817,
+     0.6248813241288644
+    ],
+    "ci_width": 0.04581945606188276,
+    "boot_se": 0.011528824618078089
+   },
+   "accuracy": {
+    "point": 0.9149004202448383,
+    "ci95": [
+     0.9112461173031244,
+     0.9186015439429929
+    ],
+    "ci_width": 0.007355426639868434,
+    "boot_se": 0.0018714718690262563
+   },
+   "f1_N": {
+    "point": 0.9536331810043026,
+    "ci95": [
+     0.9514508701776808,
+     0.9557701461047908
+    ],
+    "ci_width": 0.004319275927110011,
+    "boot_se": 0.00110713866862278
+   },
+   "f1_S": {
+    "point": 0.5506555423122765,
+    "ci95": [
+     0.509851009369265,
+     0.593712573550166
+    ],
+    "ci_width": 0.08386156418090107,
+    "boot_se": 0.021195362413934413
+   },
+   "f1_V": {
+    "point": 0.44106813996316757,
+    "ci95": [
+     0.41455283349650507,
+     0.46694894459419317
+    ],
+    "ci_width": 0.0523961110976881,
+    "boot_se": 0.013331689058681939
+   },
+   "f1_F": {
+    "point": 0.45692883895131087,
+    "ci95": [
+     0.3798425080953783,
+     0.5285755336617406
+    ],
+    "ci_width": 0.1487330255663623,
+    "boot_se": 0.037497903355183375
+   },
+   "f1_Q": {
+    "point": 0.9173955296404276,
+    "ci95": [
+     0.9073252759035617,
+     0.9272442090572012
+    ],
+    "ci_width": 0.019918933153639462,
+    "boot_se": 0.005103072547194504
+   }
+  },
+  "Decision Tree": {
+   "source": "per-beat predictions",
+   "config_changed": false,
+   "macro_f1": {
+    "point": 0.8056040432243691,
+    "ci95": [
+     0.7893850754702353,
+     0.820428879346106
+    ],
+    "ci_width": 0.03104380387587069,
+    "boot_se": 0.007793960527962355
+   },
+   "macro_f1_4class": {
+    "point": 0.7727708197962271,
+    "ci95": [
+     0.7529000227783857,
+     0.7912238332449365
+    ],
+    "ci_width": 0.038323810466550756,
+    "boot_se": 0.00964583386059723
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.7756119270274192,
+    "ci95": [
+     0.7558656487003602,
+     0.7942236712513359
+    ],
+    "ci_width": 0.038358022550975646,
+    "boot_se": 0.009628325715910253
+   },
+   "accuracy": {
+    "point": 0.9545496071624338,
+    "ci95": [
+     0.9518077379864791,
+     0.957245797551617
+    ],
+    "ci_width": 0.005438059565137876,
+    "boot_se": 0.0014238913574774166
+   },
+   "f1_N": {
+    "point": 0.9755384572957172,
+    "ci95": [
+     0.9739288567281102,
+     0.9771817918946318
+    ],
+    "ci_width": 0.0032529351665215867,
+    "boot_se": 0.0008273106984245139
+   },
+   "f1_S": {
+    "point": 0.6734317343173432,
+    "ci95": [
+     0.64054655765275,
+     0.7039009568524902
+    ],
+    "ci_width": 0.06335439919974017,
+    "boot_se": 0.016339894944058367
+   },
+   "f1_V": {
+    "point": 0.8585264614320305,
+    "ci95": [
+     0.8440162739497798,
+     0.871596044336439
+    ],
+    "ci_width": 0.027579770386659153,
+    "boot_se": 0.007013027960483832
+   },
+   "f1_F": {
+    "point": 0.5835866261398176,
+    "ci95": [
+     0.5149670955119463,
+     0.643685278103982
+    ],
+    "ci_width": 0.1287181825920357,
+    "boot_se": 0.03286923181579743
+   },
+   "f1_Q": {
+    "point": 0.9369369369369369,
+    "ci95": [
+     0.9281209445248289,
+     0.9454324347308444
+    ],
+    "ci_width": 0.017311490206015523,
+    "boot_se": 0.004404643360542806
+   }
+  },
+  "SVM-RBF (Subset)": {
+   "source": "per-beat predictions",
+   "config_changed": true,
+   "macro_f1": {
+    "point": 0.770151915339038,
+    "ci95": [
+     0.7569033877081371,
+     0.7827137912480212
+    ],
+    "ci_width": 0.025810403539884064,
+    "boot_se": 0.006611665092204705
+   },
+   "macro_f1_4class": {
+    "point": 0.722158434186015,
+    "ci95": [
+     0.7057236543215379,
+     0.7381312127350432
+    ],
+    "ci_width": 0.03240755841350529,
+    "boot_se": 0.008193819420203245
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.7232811076002889,
+    "ci95": [
+     0.7067684859010922,
+     0.7391574284002291
+    ],
+    "ci_width": 0.03238894249913693,
+    "boot_se": 0.008198171621124059
+   },
+   "accuracy": {
+    "point": 0.9261830805773799,
+    "ci95": [
+     0.9228017083866252,
+     0.9296101315549059
+    ],
+    "ci_width": 0.006808423168280675,
+    "boot_se": 0.0017744154616416627
+   },
+   "f1_N": {
+    "point": 0.9565291851006137,
+    "ci95": [
+     0.9543384943742715,
+     0.9587043029023422
+    ],
+    "ci_width": 0.004365808528070669,
+    "boot_se": 0.0011208795347792044
+   },
+   "f1_S": {
+    "point": 0.48008611410118407,
+    "ci95": [
+     0.45212346880321425,
+     0.5063457655937452
+    ],
+    "ci_width": 0.05422229679053098,
+    "boot_se": 0.014242524585803384
+   },
+   "f1_V": {
+    "point": 0.8627327232565478,
+    "ci95": [
+     0.8495046148682664,
+     0.87535915579615
+    ],
+    "ci_width": 0.02585454092788353,
+    "boot_se": 0.006665639970899926
+   },
+   "f1_F": {
+    "point": 0.5892857142857143,
+    "ci95": [
+     0.5336535672853828,
+     0.642090325937005
+    ],
+    "ci_width": 0.10843675865162217,
+    "boot_se": 0.027629470287060285
+   },
+   "f1_Q": {
+    "point": 0.9621258399511301,
+    "ci95": [
+     0.9553821661447682,
+     0.968502915076751
+    ],
+    "ci_width": 0.013120748931982784,
+    "boot_se": 0.0033564140228167535
+   }
+  },
+  "SVM-RBF (Full)": {
+   "source": "per-beat predictions",
+   "config_changed": true,
+   "macro_f1": {
+    "point": 0.865004640716891,
+    "ci95": [
+     0.8496409839101907,
+     0.8797173244095069
+    ],
+    "ci_width": 0.03007634049931618,
+    "boot_se": 0.007539005163672455
+   },
+   "macro_f1_4class": {
+    "point": 0.83613615354095,
+    "ci95": [
+     0.8170214179832287,
+     0.8543177939644743
+    ],
+    "ci_width": 0.03729637598124558,
+    "boot_se": 0.009388743955839423
+   },
+   "macro_f1_4class_drop_q_beats": {
+    "point": 0.8367855370181533,
+    "ci95": [
+     0.8174130625286237,
+     0.8548428924389556
+    ],
+    "ci_width": 0.037429829910331947,
+    "boot_se": 0.009390669949785166
+   },
+   "accuracy": {
+    "point": 0.9768865338936598,
+    "ci95": [
+     0.9748766672757172,
+     0.9789420792983738
+    ],
+    "ci_width": 0.004065412022656645,
+    "boot_se": 0.0010202081286027887
+   },
+   "f1_N": {
+    "point": 0.9877035741611105,
+    "ci95": [
+     0.986566741991057,
+     0.9888764990632711
+    ],
+    "ci_width": 0.002309757072214147,
+    "boot_se": 0.0005878754522055387
+   },
+   "f1_S": {
+    "point": 0.7403314917127072,
+    "ci95": [
+     0.707390392641517,
+     0.7737724245778644
+    ],
+    "ci_width": 0.0663820319363474,
+    "boot_se": 0.016821400736498092
+   },
+   "f1_V": {
+    "point": 0.937809187279152,
+    "ci95": [
+     0.9285426627610318,
+     0.9467714144143936
+    ],
+    "ci_width": 0.018228751653361797,
+    "boot_se": 0.00470722541456019
+   },
+   "f1_F": {
+    "point": 0.6787003610108303,
+    "ci95": [
+     0.6108738701331886,
+     0.7377124795838123
+    ],
+    "ci_width": 0.12683860945062364,
+    "boot_se": 0.032444771548530905
+   },
+   "f1_Q": {
+    "point": 0.9804785894206549,
+    "ci95": [
+     0.9756542888462593,
+     0.9853575274913486
+    ],
+    "ci_width": 0.009703238645089374,
+    "boot_se": 0.0024281928624321665
+   }
+  }
+ },
+ "paired_trio": [
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (Flatten, unweighted)",
+   "point": 0.010675018319965757,
+   "ci95": [
+    -0.001056821963393051,
+    0.02325181330007518
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0038516087727952482,
+    0.02608311409226775
+   ],
+   "share_a_better": 0.9585,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "KNN (k=3)",
+   "point": 0.012484908428385344,
+   "ci95": [
+    0.0011562932037536113,
+    0.02448883042777172
+   ],
+   "ci98_3_bonferroni3": [
+    -0.00164119523843408,
+    0.026912222958250638
+   ],
+   "share_a_better": 0.9845,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "1D-CNN (Flatten, unweighted)",
+   "b": "KNN (k=3)",
+   "point": 0.0018098901084195873,
+   "ci95": [
+    -0.010598271537276785,
+    0.013699165785314372
+   ],
+   "ci98_3_bonferroni3": [
+    -0.013242695286946937,
+    0.016895559131583558
+   ],
+   "share_a_better": 0.62,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  }
+ ],
+ "paired_trio_4class": [
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (Flatten, unweighted)",
+   "point": 0.016507744995212903,
+   "ci95": [
+    0.0015531656083727142,
+    0.0321718614794608
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0015883750144445516,
+    0.03506279408533021
+   ],
+   "share_a_better": 0.9835,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "KNN (k=3)",
+   "point": 0.016999147225362887,
+   "ci95": [
+    0.0027391110034036244,
+    0.03194543818330096
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0001729717647605924,
+    0.03478333958675238
+   ],
+   "share_a_better": 0.99,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "1D-CNN (Flatten, unweighted)",
+   "b": "KNN (k=3)",
+   "point": 0.0004914022301499843,
+   "ci95": [
+    -0.01511456849734907,
+    0.015539917051444337
+   ],
+   "ci98_3_bonferroni3": [
+    -0.017655436558744006,
+    0.019167396142757743
+   ],
+   "share_a_better": 0.535,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  }
+ ],
+ "vs_best": [
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (Flatten, unweighted)",
+   "point": 0.010675018319965757,
+   "ci95": [
+    -0.001056821963393051,
+    0.02325181330007518
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0038516087727952482,
+    0.02608311409226775
+   ],
+   "share_a_better": 0.9585,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false,
+   "ci_simultaneous": [
+    -0.005451066281439013,
+    0.029070477298530628
+   ],
+   "simultaneous_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "KNN (k=3)",
+   "point": 0.012484908428385344,
+   "ci95": [
+    0.0011562932037536113,
+    0.02448883042777172
+   ],
+   "ci98_3_bonferroni3": [
+    -0.00164119523843408,
+    0.026912222958250638
+   ],
+   "share_a_better": 0.9845,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false,
+   "ci_simultaneous": [
+    -0.0033407866370256194,
+    0.029511045944473187
+   ],
+   "simultaneous_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "SVM-RBF (Full)",
+   "point": 0.024328877814569827,
+   "ci95": [
+    0.0134580642802106,
+    0.03685462426229887
+   ],
+   "ci98_3_bonferroni3": [
+    0.010694900093091484,
+    0.0400394857327045
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.008751099904895672,
+    0.042862432065429924
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Decision Tree",
+   "point": 0.08372947530709174,
+   "ci95": [
+    0.07092213402288805,
+    0.09677983708591584
+   ],
+   "ci98_3_bonferroni3": [
+    0.06813173375618926,
+    0.09905959400356798
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.0662178895571504,
+    0.10176260171429538
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "SVM-RBF (Subset)",
+   "point": 0.11918160319242277,
+   "ci95": [
+    0.10684434437444845,
+    0.13176986840734062
+   ],
+   "ci98_3_bonferroni3": [
+    0.10396432260282551,
+    0.13363333697478677
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.10248851781991336,
+    0.13502090486219337
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Logistic Regression",
+   "point": 0.22539727215716387,
+   "ci95": [
+    0.20687045161924053,
+    0.24489788086700315
+   ],
+   "ci98_3_bonferroni3": [
+    0.20254727739179698,
+    0.24861790352134014
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.199946410600471,
+    0.25185666388030686
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (GAP, spec)",
+   "point": 0.23751816581359964,
+   "ci95": [
+    0.2247317190155093,
+    0.25063371937172685
+   ],
+   "ci98_3_bonferroni3": [
+    0.2223084056337408,
+    0.2536616126313528
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.22118148549154262,
+    0.2564395285106262
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Nearest Centroid",
+   "point": 0.5492701140608648,
+   "ci95": [
+    0.5344131042701414,
+    0.5631081999570645
+   ],
+   "ci98_3_bonferroni3": [
+    0.5304685102048956,
+    0.5658406857241068
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.5289095182053394,
+    0.5682650463556009
+   ],
+   "simultaneous_excludes_zero": true
+  }
+ ],
+ "paired_adjacent": [
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (Flatten, unweighted)",
+   "point": 0.010675018319965757,
+   "ci95": [
+    -0.001056821963393051,
+    0.02325181330007518
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0038516087727952482,
+    0.02608311409226775
+   ],
+   "share_a_better": 0.9585,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "1D-CNN (Flatten, unweighted)",
+   "b": "KNN (k=3)",
+   "point": 0.0018098901084195873,
+   "ci95": [
+    -0.010598271537276785,
+    0.013699165785314372
+   ],
+   "ci98_3_bonferroni3": [
+    -0.013242695286946937,
+    0.016895559131583558
+   ],
+   "share_a_better": 0.62,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "KNN (k=3)",
+   "b": "SVM-RBF (Full)",
+   "point": 0.011843969386184483,
+   "ci95": [
+    0.0008228406733422928,
+    0.023471501595791228
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0014066837751199567,
+    0.025894565126705404
+   ],
+   "share_a_better": 0.9795,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "SVM-RBF (Full)",
+   "b": "Decision Tree",
+   "point": 0.05940059749252191,
+   "ci95": [
+    0.04450771824790156,
+    0.07364442150206582
+   ],
+   "ci98_3_bonferroni3": [
+    0.0411482113535382,
+    0.07641237831155581
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  },
+  {
+   "a": "Decision Tree",
+   "b": "SVM-RBF (Subset)",
+   "point": 0.03545212788533103,
+   "ci95": [
+    0.02064087929748428,
+    0.05001098089875299
+   ],
+   "ci98_3_bonferroni3": [
+    0.016467673504344305,
+    0.053161861471945945
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  },
+  {
+   "a": "SVM-RBF (Subset)",
+   "b": "Logistic Regression",
+   "point": 0.1062156689647411,
+   "ci95": [
+    0.08757945306766442,
+    0.12529419952822893
+   ],
+   "ci98_3_bonferroni3": [
+    0.08349038094675694,
+    0.12890234422110028
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  },
+  {
+   "a": "Logistic Regression",
+   "b": "1D-CNN (GAP, spec)",
+   "point": 0.01212089365643576,
+   "ci95": [
+    -0.006053395709912077,
+    0.029916932067140262
+   ],
+   "ci98_3_bonferroni3": [
+    -0.009232398732271352,
+    0.033067699225060004
+   ],
+   "share_a_better": 0.908,
+   "ci95_excludes_zero": false,
+   "bonferroni_excludes_zero": false
+  },
+  {
+   "a": "1D-CNN (GAP, spec)",
+   "b": "Nearest Centroid",
+   "point": 0.31175194824726515,
+   "ci95": [
+    0.3001466108999655,
+    0.3230439731936898
+   ],
+   "ci98_3_bonferroni3": [
+    0.2979069147942217,
+    0.32522626412869826
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  }
+ ],
+ "named_pairs": {
+  "svm_full_minus_subset": {
+   "a": "SVM-RBF (Full)",
+   "b": "SVM-RBF (Subset)",
+   "point": 0.09485272537785294,
+   "ci95": [
+    0.07978894723925176,
+    0.1096830231210812
+   ],
+   "ci98_3_bonferroni3": [
+    0.07630793906686484,
+    0.11293344167595472
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  },
+  "cnn_flatten_minus_gap_spec": {
+   "a": "1D-CNN (Flatten, unweighted)",
+   "b": "1D-CNN (GAP, spec)",
+   "point": 0.22684314749363388,
+   "ci95": [
+    0.2116710383224558,
+    0.24125912769044947
+   ],
+   "ci98_3_bonferroni3": [
+    0.2080473960658259,
+    0.2441160382436472
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true
+  }
+ },
+ "vs_best_4class": [
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (Flatten, unweighted)",
+   "point": 0.016507744995212903,
+   "ci95": [
+    0.0015531656083727142,
+    0.0321718614794608
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0015883750144445516,
+    0.03506279408533021
+   ],
+   "share_a_better": 0.9835,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false,
+   "ci_simultaneous": [
+    -0.003268967969935917,
+    0.039320512295026436
+   ],
+   "simultaneous_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "KNN (k=3)",
+   "point": 0.016999147225362887,
+   "ci95": [
+    0.0027391110034036244,
+    0.03194543818330096
+   ],
+   "ci98_3_bonferroni3": [
+    -0.0001729717647605924,
+    0.03478333958675238
+   ],
+   "share_a_better": 0.99,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": false,
+   "ci_simultaneous": [
+    -0.0035605333021419016,
+    0.03825590251114721
+   ],
+   "simultaneous_excludes_zero": false
+  },
+  {
+   "a": "Random Forest",
+   "b": "SVM-RBF (Full)",
+   "point": 0.032138674138794565,
+   "ci95": [
+    0.018134511116636824,
+    0.04769543940073893
+   ],
+   "ci98_3_bonferroni3": [
+    0.01497400323404581,
+    0.051315618561334715
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.012552905831251003,
+    0.05518769076336039
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Decision Tree",
+   "point": 0.09550400788351743,
+   "ci95": [
+    0.07938607307880739,
+    0.1118329672512872
+   ],
+   "ci98_3_bonferroni3": [
+    0.07631255047843818,
+    0.11456443081386168
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.07401645690767979,
+    0.11746453342421416
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "SVM-RBF (Subset)",
+   "point": 0.1461163934937295,
+   "ci95": [
+    0.13097562911096444,
+    0.1613698536332356
+   ],
+   "ci98_3_bonferroni3": [
+    0.1278461849492298,
+    0.1644211004700224
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.1257099661268212,
+    0.16611903200216765
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Logistic Regression",
+   "point": 0.2677034021219802,
+   "ci95": [
+    0.24468908835662326,
+    0.2921439830560448
+   ],
+   "ci98_3_bonferroni3": [
+    0.23926151534166412,
+    0.2961859679754197
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.2359162368329201,
+    0.29983404193048124
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "1D-CNN (GAP, spec)",
+   "point": 0.2866147777179118,
+   "ci95": [
+    0.2708361049667176,
+    0.3023942440218761
+   ],
+   "ci98_3_bonferroni3": [
+    0.26738378199012147,
+    0.30578191642140695
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.26557206588871396,
+    0.310209982662328
+   ],
+   "simultaneous_excludes_zero": true
+  },
+  {
+   "a": "Random Forest",
+   "b": "Nearest Centroid",
+   "point": 0.5660807012099323,
+   "ci95": [
+    0.5482664019331543,
+    0.5823751912347221
+   ],
+   "ci98_3_bonferroni3": [
+    0.5447322837812277,
+    0.5860339583405062
+   ],
+   "share_a_better": 1.0,
+   "ci95_excludes_zero": true,
+   "bonferroni_excludes_zero": true,
+   "ci_simultaneous": [
+    0.5422959593807188,
+    0.5887548246440419
+   ],
+   "simultaneous_excludes_zero": true
+  }
+ ],
+ "any_trio_pair_separated_ci95": true,
+ "any_trio_pair_separated_bonferroni": false,
+ "rank_first_share": {
+  "Random Forest": 0.9485,
+  "1D-CNN (Flatten, unweighted)": 0.0395,
+  "KNN (k=3)": 0.012,
+  "SVM-RBF (Full)": 0.0,
+  "Decision Tree": 0.0,
+  "SVM-RBF (Subset)": 0.0,
+  "Logistic Regression": 0.0,
+  "1D-CNN (GAP, spec)": 0.0,
+  "Nearest Centroid": 0.0
+ },
+ "rank_first_share_4class": {
+  "Random Forest": 0.975,
+  "1D-CNN (Flatten, unweighted)": 0.0155,
+  "KNN (k=3)": 0.0095,
+  "SVM-RBF (Full)": 0.0,
+  "Decision Tree": 0.0,
+  "SVM-RBF (Subset)": 0.0,
+  "Logistic Regression": 0.0,
+  "1D-CNN (GAP, spec)": 0.0,
+  "Nearest Centroid": 0.0
+ },
+ "sensitivity_4class": {
+  "definition_a": "mean of the N, S, V, F F1 scores of the 5-class predictions (Q score dropped from the average)",
+  "definition_b": "all true-Q test beats removed, then mean F1 of N, S, V, F",
+  "ranking_5class": [
+   "Random Forest",
+   "1D-CNN (Flatten, unweighted)",
+   "KNN (k=3)",
+   "SVM-RBF (Full)",
+   "Decision Tree",
+   "SVM-RBF (Subset)",
+   "Logistic Regression",
+   "1D-CNN (GAP, spec)",
+   "Nearest Centroid"
+  ],
+  "ranking_4class": [
+   "Random Forest",
+   "1D-CNN (Flatten, unweighted)",
+   "KNN (k=3)",
+   "SVM-RBF (Full)",
+   "Decision Tree",
+   "SVM-RBF (Subset)",
+   "Logistic Regression",
+   "1D-CNN (GAP, spec)",
+   "Nearest Centroid"
+  ],
+  "ranking_changed": false,
+  "top3_same_set": true,
+  "drop": {
+   "Nearest Centroid": 0.037869278000783824,
+   "KNN (k=3)": 0.025572929648693843,
+   "Random Forest": 0.0210586908517163,
+   "1D-CNN (GAP, spec)": 0.07015530275602844,
+   "1D-CNN (Flatten, unweighted)": 0.026891417526963446,
+   "Logistic Regression": 0.06336482081653261,
+   "Decision Tree": 0.03283322342814199,
+   "SVM-RBF (Subset)": 0.04799348115302304,
+   "SVM-RBF (Full)": 0.028868487175941038
+  }
+ },
+ "f_class": {
+  "n_test_beats": 162,
+  "share_of_test": 0.007399963456970583,
+  "best_model": "Random Forest",
+  "recall": 0.7098765432098766,
+  "recall_wilson95": [
+   0.6357750117880137,
+   0.7742551486959954
+  ],
+  "recall_change_per_beat": 0.006172839506172839,
+  "f1_ci_width": {
+   "Random Forest": 0.10683744949549157,
+   "1D-CNN (Flatten, unweighted)": 0.12541168314582996,
+   "KNN (k=3)": 0.11388478330775331,
+   "SVM-RBF (Full)": 0.12683860945062364,
+   "Decision Tree": 0.1287181825920357,
+   "SVM-RBF (Subset)": 0.10843675865162217,
+   "Logistic Regression": 0.1487330255663623,
+   "1D-CNN (GAP, spec)": 0.07979114806147958,
+   "Nearest Centroid": 0.018416301547621534
+  },
+  "f1_ci95": {
+   "Random Forest": [
+    0.7026936635632288,
+    0.8095311130587204
+   ],
+   "1D-CNN (Flatten, unweighted)": [
+    0.6351767585362911,
+    0.760588441682121
+   ],
+   "KNN (k=3)": [
+    0.6757633522435421,
+    0.7896481355512954
+   ],
+   "SVM-RBF (Full)": [
+    0.6108738701331886,
+    0.7377124795838123
+   ],
+   "Decision Tree": [
+    0.5149670955119463,
+    0.643685278103982
+   ],
+   "SVM-RBF (Subset)": [
+    0.5336535672853828,
+    0.642090325937005
+   ],
+   "Logistic Regression": [
+    0.3798425080953783,
+    0.5285755336617406
+   ],
+   "1D-CNN (GAP, spec)": [
+    0.28258221680876977,
+    0.36237336487024935
+   ],
+   "Nearest Centroid": [
+    0.054020322896007285,
+    0.07243662444362882
+   ]
+  },
+  "f1_point": {
+   "Random Forest": 0.759075907590759,
+   "1D-CNN (Flatten, unweighted)": 0.7014925373134329,
+   "KNN (k=3)": 0.7350993377483444,
+   "SVM-RBF (Full)": 0.6787003610108303,
+   "Decision Tree": 0.5835866261398176,
+   "SVM-RBF (Subset)": 0.5892857142857143,
+   "Logistic Regression": 0.45692883895131087,
+   "1D-CNN (GAP, spec)": 0.32242990654205606,
+   "Nearest Centroid": 0.06319702602230483
+  }
+ },
+ "reviewer_claims_checked": {
+  "rf_macro_f1_ci": {
+   "reviewer": [
+    0.889,
+    0.876,
+    0.901
+   ]
+  },
+  "cnn_macro_f1_ci": {
+   "reviewer": [
+    0.879,
+    0.863,
+    0.893
+   ]
+  },
+  "knn_macro_f1_ci": {
+   "reviewer": [
+    0.877,
+    0.863,
+    0.89
+   ]
+  },
+  "f_ci_width": {
+   "reviewer": 0.1
+  },
+  "rf_4class": {
+   "reviewer": [
+    0.889,
+    0.868
+   ]
+  }
+ }
+}

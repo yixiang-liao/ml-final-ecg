@@ -1,0 +1,212 @@
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+LR  C=0.01  cw=none     val F1=0.6087 iter=168
+LR  C=0.01  cw=balanced val F1=0.4833 iter=178
+LR  C=0.1   cw=none     val F1=0.6622 iter=279
+LR  C=0.1   cw=balanced val F1=0.4855 iter=393
+LR  C=1.0   cw=none     val F1=0.6712 iter=450
+LR  C=1.0   cw=balanced val F1=0.4861 iter=634
+LR  C=10.0  cw=none     val F1=0.6748 iter=571
+LR  C=10.0  cw=balanced val F1=0.4844 iter=788
+LR selected: {'C': 10.0, 'class_weight': 'none'} 
+
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+DT  depth=2     cw=balanced val F1=0.1236 train F1=0.1236
+DT  depth=2     cw=none     val F1=0.3141 train F1=0.3156
+DT  depth=4     cw=balanced val F1=0.4468 train F1=0.4561
+DT  depth=4     cw=none     val F1=0.4865 train F1=0.4847
+DT  depth=6     cw=balanced val F1=0.6137 train F1=0.6243
+DT  depth=6     cw=none     val F1=0.6420 train F1=0.6490
+DT  depth=8     cw=balanced val F1=0.6129 train F1=0.6374
+DT  depth=8     cw=none     val F1=0.7372 train F1=0.7595
+DT  depth=10    cw=balanced val F1=0.6536 train F1=0.7022
+DT  depth=10    cw=none     val F1=0.7784 train F1=0.8233
+DT  depth=12    cw=balanced val F1=0.6992 train F1=0.7689
+DT  depth=12    cw=none     val F1=0.7992 train F1=0.8725
+DT  depth=15    cw=balanced val F1=0.7416 train F1=0.8373
+DT  depth=15    cw=none     val F1=0.8155 train F1=0.9193
+DT  depth=20    cw=balanced val F1=0.7866 train F1=0.9030
+DT  depth=20    cw=none     val F1=0.8212 train F1=0.9419
+DT  depth=25    cw=balanced val F1=0.8037 train F1=0.9325
+DT  depth=25    cw=none     val F1=0.8192 train F1=0.9584
+DT  depth=30    cw=balanced val F1=0.8104 train F1=0.9495
+DT  depth=30    cw=none     val F1=0.8116 train F1=0.9684
+DT  depth=None  cw=balanced val F1=0.8367 train F1=1.0000
+DT  depth=None  cw=none     val F1=0.8083 train F1=1.0000
+DT selected: {'max_depth': 'None', 'class_weight': 'balanced'} 
+
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+SVM C=1.0    gamma=0.25x cw=balanced val F1=0.6159 nSV=6436 fit=17s
+SVM C=1.0    gamma=0.25x cw=none     val F1=0.6816 nSV=6104 fit=16s
+SVM C=1.0    gamma=1.0 x cw=balanced val F1=0.6432 nSV=5006 fit=12s
+SVM C=1.0    gamma=1.0 x cw=none     val F1=0.7413 nSV=4729 fit=11s
+SVM C=1.0    gamma=4.0 x cw=balanced val F1=0.6700 nSV=4948 fit=15s
+SVM C=1.0    gamma=4.0 x cw=none     val F1=0.7688 nSV=4818 fit=14s
+SVM C=10.0   gamma=0.25x cw=balanced val F1=0.6486 nSV=4576 fit=11s
+SVM C=10.0   gamma=0.25x cw=none     val F1=0.7414 nSV=4305 fit=10s
+SVM C=10.0   gamma=1.0 x cw=balanced val F1=0.6966 nSV=3838 fit=9s
+SVM C=10.0   gamma=1.0 x cw=none     val F1=0.7917 nSV=3672 fit=9s
+SVM C=10.0   gamma=4.0 x cw=balanced val F1=0.7394 nSV=4480 fit=13s
+SVM C=10.0   gamma=4.0 x cw=none     val F1=0.7789 nSV=4454 fit=11s
+SVM C=100.0  gamma=0.25x cw=balanced val F1=0.6901 nSV=3528 fit=7s
+SVM C=100.0  gamma=0.25x cw=none     val F1=0.7786 nSV=3357 fit=8s
+SVM C=100.0  gamma=1.0 x cw=balanced val F1=0.7461 nSV=3315 fit=8s
+SVM C=100.0  gamma=1.0 x cw=none     val F1=0.7896 nSV=3265 fit=8s
+SVM C=100.0  gamma=4.0 x cw=balanced val F1=0.7647 nSV=4384 fit=10s
+SVM C=100.0  gamma=4.0 x cw=none     val F1=0.7681 nSV=4376 fit=11s
+SVM C=1000.0 gamma=0.25x cw=balanced val F1=0.7242 nSV=2936 fit=9s
+SVM C=1000.0 gamma=0.25x cw=none     val F1=0.7686 nSV=2875 fit=9s
+SVM C=1000.0 gamma=1.0 x cw=balanced val F1=0.7613 nSV=3188 fit=8s
+SVM C=1000.0 gamma=1.0 x cw=none     val F1=0.7695 nSV=3192 fit=7s
+SVM C=1000.0 gamma=4.0 x cw=balanced val F1=0.7654 nSV=4370 fit=9s
+SVM C=1000.0 gamma=4.0 x cw=none     val F1=0.7653 nSV=4372 fit=9s
+SVM selected: {'C': 10.0, 'gamma': 0.004218664485961199, 'gamma_x_scale': 1.0, 'class_weight': 'none'} edge: {'C': False, 'gamma': False} 
+
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+written: D:\115-1_ML_Final\ECG-ML\outputs\supplement\selection.json
+RF  min_samples_leaf=1   val F1=0.9017
+RF  min_samples_leaf=2   val F1=0.8962
+RF  min_samples_leaf=5   val F1=0.8653
+RF  min_samples_leaf=10  val F1=0.8154
+RF  min_samples_leaf=20  val F1=0.7646
+RF seeds: [np.float64(0.9017), np.float64(0.9003), np.float64(0.8975), np.float64(0.8989), np.float64(0.8973)] mean 0.8991 sd 0.0019
+written: D:\115-1_ML_Final\ECG-ML\outputs\supplement\selection.json

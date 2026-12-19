@@ -1,0 +1,85 @@
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] orig gap_36k             w=none     lr=1e-03  best_ep=20/20  val F1=0.8741  step=0.0372  67s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] orig gap_36k             w=balanced lr=1e-03  best_ep= 8/12  val F1=0.7753  step=0.1119  45s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] orig flatten_65k         w=none     lr=1e-03  best_ep= 9/13  val F1=0.9146  step=0.0149  41s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] orig flatten_65k         w=balanced lr=1e-03  best_ep=16/20  val F1=0.8168  step=0.0471  56s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=none     lr=1e-03  best_ep=54/60  val F1=0.9102  step=0.0329  197s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=none     lr=3e-04  best_ep=58/60  val F1=0.8874  step=0.0364  205s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=sqrt     lr=1e-03  best_ep=18/28  val F1=0.8708  step=0.0643  92s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=sqrt     lr=3e-04  best_ep=23/33  val F1=0.8778  step=0.0370  110s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=balanced lr=1e-03  best_ep=26/36  val F1=0.8236  step=0.0941  106s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_36k             w=balanced lr=3e-04  best_ep=26/36  val F1=0.7722  step=0.0770  174s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=none     lr=1e-03  best_ep=46/56  val F1=0.9039  step=0.0334  843s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=none     lr=3e-04  best_ep=36/46  val F1=0.8894  step=0.0346  689s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=sqrt     lr=1e-03  best_ep=12/22  val F1=0.8695  step=0.1017  350s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=sqrt     lr=3e-04  best_ep=18/28  val F1=0.8691  step=0.0454  314s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=balanced lr=1e-03  best_ep= 8/18  val F1=0.7681  step=0.0735  277s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long gap_wide_65k        w=balanced lr=3e-04  best_ep=18/28  val F1=0.7987  step=0.0672  433s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=none     lr=1e-03  best_ep=28/38  val F1=0.9228  step=0.0092  349s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=none     lr=3e-04  best_ep=25/35  val F1=0.9213  step=0.0087  212s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=sqrt     lr=1e-03  best_ep=12/22  val F1=0.9069  step=0.0166  132s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=sqrt     lr=3e-04  best_ep=23/33  val F1=0.9107  step=0.0119  281s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=balanced lr=1e-03  best_ep=21/31  val F1=0.8530  step=0.0413  294s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_65k         w=balanced lr=3e-04  best_ep=43/53  val F1=0.8656  step=0.0300  485s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=none     lr=1e-03  best_ep=32/42  val F1=0.9201  step=0.0120  262s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=none     lr=3e-04  best_ep=36/46  val F1=0.9208  step=0.0079  312s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=sqrt     lr=1e-03  best_ep=12/22  val F1=0.9030  step=0.0152  50s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=sqrt     lr=3e-04  best_ep=29/39  val F1=0.9088  step=0.0134  79s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=balanced lr=1e-03  best_ep=36/46  val F1=0.8698  step=0.0329  53s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+[seed 45] long flatten_narrow_36k  w=balanced lr=3e-04  best_ep=14/24  val F1=0.8269  step=0.0379  23s
+written: D:\115-1_ML_Final\ECG-ML\outputs\supplement\cnn_seed45.json

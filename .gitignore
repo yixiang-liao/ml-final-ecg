@@ -1,0 +1,18 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+node_modules/
+
+# the original CSVs (412 MB and 103 MB) stay out; data/mitbih.npz is the copy that is committed
+data/*.csv
+
+# presentation deliverables are kept outside this repository
+*.pptx
+*.html
+
+# editor / OS
+.vscode/
+Thumbs.db
+.DS_Store

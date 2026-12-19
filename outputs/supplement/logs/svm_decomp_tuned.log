@@ -1,0 +1,39 @@
+config: tuned {'C': 10.0, 'gamma': 0.004218664485961199, 'class_weight': None}
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural      seed=46 n= 11434  val F1=0.8438  fit=   11.5s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural      seed=42 n= 11434  val F1=0.8395  fit=   11.3s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural      seed=44 n= 11434  val F1=0.8436  fit=   11.3s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural      seed=45 n= 11434  val F1=0.8402  fit=   11.5s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural      seed=43 n= 11434  val F1=0.8474  fit=   11.4s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+capped       seed=43 n= 11434  val F1=0.7819  fit=    7.4s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+capped       seed=44 n= 11434  val F1=0.7960  fit=    8.4s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+capped       seed=45 n= 11434  val F1=0.7890  fit=    8.3s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+capped       seed=42 n= 11434  val F1=0.7917  fit=    8.8s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+capped       seed=46 n= 11434  val F1=0.7962  fit=    9.0s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+natural_30k  seed=42 n= 30000  val F1=0.8664  fit=   45.3s
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+full         seed=42 n= 74420  val F1=0.8824  fit=  331.5s
+{'proportion_effect_capped_minus_natural': -0.05194731947252029, 'size_effect_full_minus_natural': 0.03952242443525067, 'naive_full_minus_capped': 0.09146974390777096}
+written: D:\115-1_ML_Final\ECG-ML\outputs\supplement\svm_decomposition_tuned.json

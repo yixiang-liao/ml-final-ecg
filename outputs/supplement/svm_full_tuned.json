@@ -1,0 +1,106 @@
+{
+ "env": {
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_threads": 32,
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "torch": "2.14.1+cu130",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 5060"
+ },
+ "model": {
+  "accuracy": 0.9768865338936598,
+  "macro_f1": 0.865004640716891,
+  "weighted_f1": 0.9753035081077858,
+  "per_class": {
+   "N": {
+    "precision": 0.9780820435112025,
+    "recall": 0.9975162821503477,
+    "f1": 0.9877035741611105,
+    "support": 18118
+   },
+   "S": {
+    "precision": 0.9598853868194842,
+    "recall": 0.6025179856115108,
+    "f1": 0.7403314917127072,
+    "support": 556
+   },
+   "V": {
+    "precision": 0.9602026049204052,
+    "recall": 0.9164364640883977,
+    "f1": 0.937809187279152,
+    "support": 1448
+   },
+   "F": {
+    "precision": 0.8173913043478261,
+    "recall": 0.5802469135802469,
+    "f1": 0.6787003610108303,
+    "support": 162
+   },
+   "Q": {
+    "precision": 0.9929846938775511,
+    "recall": 0.9682835820895522,
+    "f1": 0.9804785894206549,
+    "support": 1608
+   }
+  },
+  "confusion_matrix": [
+   [
+    18073,
+    12,
+    23,
+    3,
+    7
+   ],
+   [
+    211,
+    335,
+    10,
+    0,
+    0
+   ],
+   [
+    97,
+    2,
+    1327,
+    18,
+    4
+   ],
+   [
+    50,
+    0,
+    18,
+    94,
+    0
+   ],
+   [
+    47,
+    0,
+    4,
+    0,
+    1557
+   ]
+  ],
+  "train_time_s": 394.24273490003543,
+  "predict_time_s": 11.65530659997603,
+  "device": "CPU",
+  "n_train": 87554,
+  "params": "C=10, gamma=0.00422 (1x scale), class_weight=none, all training beats",
+  "n_support_vectors": 8562,
+  "config_changed": true,
+  "change_reason": "C, gamma and class_weight tuned on validation with the capped subset, transferred to the full set",
+  "timing_note": "measured on an otherwise idle machine",
+  "timing_idle": true,
+  "notebook": {
+   "accuracy": 0.911200438516353,
+   "macro_f1": 0.7206276858820362,
+   "weighted_f1": 0.928386153145371,
+   "params": "C=1, gamma=scale, all training beats",
+   "train_time_s": 698.2667733000053,
+   "predict_time_s": 82.23805710000306,
+   "n_support_vectors": 34618
+  }
+ }
+}

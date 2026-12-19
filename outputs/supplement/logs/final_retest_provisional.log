@@ -1,0 +1,3 @@
+D:\115-1_ML_Final\ECG-ML\.venv\Lib\site-packages\sklearn\metrics\_classification.py:2148: FutureWarning: The default value of `average` will change from None to 'binary' in 1.12.
+  warnings.warn(
+same CM  Nearest Centroid               macro-F1=0.3401 (notebook 0.3401)  acc=0.5388  train=   0.16s predict=  0.02s
