@@ -28,7 +28,9 @@
 
 ## 資料
 
-資料已經放在 repository 裡：`data/mitbih.npz`（43 MB），clone 之後不必另外下載。它是 Kaggle 兩個 CSV 檔合併壓縮後的版本，數值與 CSV 完全相同；轉檔方式和檔案格式見 [data/README.md](data/README.md)。
+資料已經放在 repository 裡：`data/mitbih.npz`（43 MB），clone 之後不必另外下載。
+
+Kaggle 原始的兩個 CSV 檔沒有放進來，因為資料集太大：訓練檔 412 MB、測試檔 103 MB，合計超過 500 MB，而 GitHub 會擋下超過 100 MB 的單一檔案，光是訓練檔就放不進來。`mitbih.npz` 是這兩個 CSV 合併壓縮後的版本，數值與 CSV 完全相同，所以用哪一個來源讀，結果都一樣。轉檔方式和檔案格式見 [data/README.md](data/README.md)；想要原始 CSV 的話，可以從下面的 Kaggle 連結下載。
 
 | 陣列 | 對應的 CSV | 筆數 | 用途 |
 |---|---|---|---|
@@ -40,7 +42,7 @@
 - 來源：Kaggle「[ECG Heartbeat Categorization Dataset](https://www.kaggle.com/datasets/shayanfazeli/heartbeat)」（Kachuee et al., 2018 的預處理版本）。
 - 原始資料：MIT-BIH Arrhythmia Database（Moody & Mark；PhysioNet，DOI 10.13026/C2F305），以 Open Data Commons Attribution License v1.0 釋出。
 
-## 目錄
+## 這個 repository 放了什麼
 
 ```
 ECG-ML/
@@ -49,10 +51,16 @@ ECG-ML/
 ├── data/              資料：mitbih.npz（訓練與測試），以及產生它的 make_npz.py
 ├── figures/           圖：01–21 來自 notebook，S1–S10 來自補充實驗
 ├── outputs/           結果：results.json（第一輪）、results_supplement.json（修正後）
+├── slides/            口頭報告的簡報（PDF）
 └── requirements.txt
 ```
 
-口頭報告的簡報與 HTML 報告不在這個 repository 裡。
+- **程式**：`analysis.ipynb` 和 `supplement/` 裡的腳本，可以重現所有結果。
+- **資料**：壓縮後的 `data/mitbih.npz`。原始 CSV 太大，沒有放（見上一節）。
+- **結果與圖**：`outputs/` 的 JSON 與 CSV、`figures/` 的 PNG。
+- **簡報**：`slides/` 裡的 PDF，是口頭報告時使用的版本，最後幾頁是對老師講評的回應。
+
+沒有放的：兩個原始 CSV 檔、簡報的 PowerPoint 原始檔，以及給組員看的 HTML 報告。
 
 ## 安裝
 
